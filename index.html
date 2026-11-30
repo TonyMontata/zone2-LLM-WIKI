@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zone 2 訓練與耐力運動科學｜教學簡報</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #34d399;
+      --warn: #fbbf24;
+      --danger: #f87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 28px;
+      background: rgba(15, 23, 42, 0.9);
+      border-bottom: 1px solid #334155;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .badge {
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 12px;
+    }
+    main {
+      flex: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+    .slide {
+      display: none;
+      width: 100%;
+      max-width: 980px;
+      background: var(--card);
+      border: 1px solid #334155;
+      border-radius: 20px;
+      padding: 40px 48px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+      animation: fadeIn 0.25s ease;
+    }
+    .slide.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h1 { font-size: 38px; line-height: 1.25; margin-bottom: 16px; color: #fff; }
+    h2 { font-size: 28px; margin-bottom: 20px; color: var(--accent); }
+    p { font-size: 18px; line-height: 1.7; color: #e2e8f0; margin-bottom: 14px; }
+    ul { margin-left: 22px; margin-bottom: 16px; }
+    li { font-size: 17px; line-height: 1.75; color: #e2e8f0; margin-bottom: 8px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 12px; }
+    .box {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .box-title { font-weight: 700; color: var(--accent2); margin-bottom: 8px; font-size: 16px; }
+    .warn-box { border-left: 4px solid var(--warn); }
+    .source-tag {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px dashed #334155;
+      padding-top: 10px;
+    }
+    .quiz-btn {
+      display: block;
+      width: 100%;
+      text-align: left;
+      background: #0f172a;
+      color: var(--text);
+      border: 1px solid #475569;
+      border-radius: 10px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    .quiz-btn:hover { border-color: var(--accent); }
+    #quiz-feedback { font-weight: 600; margin-top: 8px; min-height: 24px; }
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 28px;
+      border-top: 1px solid #334155;
+      background: #0f172a;
+    }
+    .controls button {
+      background: var(--accent);
+      color: #0f172a;
+      border: none;
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+    .controls button:disabled { opacity: 0.35; cursor: not-allowed; }
+    @media (max-width: 768px) {
+      .grid-2 { grid-template-columns: 1fr; }
+      .slide { padding: 24px; }
+      h1 { font-size: 28px; }
+      h2 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>LLM Wiki 教學簡報｜Zone 2 訓練與耐力運動科學</div>
+    <div class="badge" id="slide-counter">1 / 7</div>
+  </header>
+
+  <main>
+    <!-- Slide 1 -->
+    <section class="slide active">
+      <div class="badge" style="margin-bottom: 14px;">零基礎入門指南</div>
+      <h1>Zone 2 訓練是什麼？<br/>別只聽口號，看懂科學與實戰</h1>
+      <p>你是不是常聽到「練耐力、燃脂、抗老就該把 80% 時間留給 Zone 2」？本簡報根據 5 篇運動科學與實務文章整理而成的 LLM Wiki，帶你用 7 張投影片搞懂核心原理與正確練法。</p>
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">你將學到什麼</div>
+          <ul>
+            <li>Zone 2 的生理定義與乳酸/呼吸閾值</li>
+            <li>粒線體適應與「脂肪燃燒」的真實運作</li>
+          </ul>
+        </div>
+        <div class="box">
+          <div class="box-title">你將避開什麼坑</div>
+          <ul>
+            <li>每週只練 2–4 小時卻盲目照抄 80/20 的陷阱</li>
+            <li>心率算法差異、假性 Zone 3 與空腹斷碳迷思</li>
+          </ul>
+        </div>
+      </div>
+      <div class="source-tag">知識來源：LLM Wiki（01-physiological-definition、03-2026-scientific-recalibration、sources）</div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide">
+      <h2>1. 生理學定義：LT1 / VT1 與乳酸穩態</h2>
+      <p>在耐力運動生理學中，<strong>Zone 2</strong> 通常指位於<strong>第一乳酸閾值（LT1）</strong>與<strong>第一換氣閾值（VT1）</strong>下緣的低強度有氧區間。</p>
+      <ul>
+        <li><strong>血乳酸穩態：</strong>血乳酸濃度約維持在 <strong>1.5–2.0 mmol/L</strong>（廣義約 1–2 mmol/L），生成與清除大致平衡。</li>
+        <li><strong>乳酸穿梭與 Cori Cycle：</strong>慢肌（Type I）、心臟與大腦可利用乳酸作為燃料，肝臟也能參與轉換，不易迅速累積過度疲勞。</li>
+        <li><strong>長期進步指標（閾值右移）：</strong>持續訓練可讓 LT1/VT1 往右移，代表相同心率或閾值下能跑更快、踩更穩。</li>
+      </ul>
+      <div class="source-tag">知識來源：LLM Wiki / 01-physiological-definition.md（引用專家共識與閾值概念）</div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide">
+      <h2>2. 為什麼最大心率百分比寫法不同？</h2>
+      <p>不同手錶或文章看到的 Zone 2 心率數字不一樣，是因為<strong>基準與公式不同</strong>：</p>
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">預設公式 / 一般估算</div>
+          <p>部分五區模型或入門說明常以最大心率 <strong>60%–70%</strong> 標示，或搭配 <code>220 - 年齡</code> 估算，但個體誤差較大。</p>
+        </div>
+        <div class="box warn-box">
+          <div class="box-title" style="color: var(--warn);">閾值與實測校準觀點</div>
+          <p>多數耐力文獻與 VT1/LT1 討論常見落在最大心率 <strong>70%–80%</strong>（亦有 67%–82% 或精準區間 70%–76% 說法），需依個人實測與體感校準。</p>
+        </div>
+      </div>
+      <div class="source-tag">知識來源：LLM Wiki / 01-physiological-definition.md &amp; 05-faq-and-myths.md</div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide">
+      <h2>3. 粒線體與燃脂：不是「躺著就變強」</h2>
+      <ul>
+        <li><strong>肌纖維與訊號通路：</strong>Zone 2 主要徵召慢縮肌（Type I），與 AMPK、PGC-1α、CaMK 等適應通路及微血管新生相關。</li>
+        <li><strong>時間門檻（最新文獻提醒）：</strong>2025–2026 回顧研究指出，純低強度若要有效活化細胞訊號，常需要較長時間（常見討論約 60–90 分鐘以上）；中高強度同樣能刺激粒線體適應。</li>
+        <li><strong>碳水點火效應：</strong>脂肪氧化需要碳水化合物代謝協同；長時間不補水與碳水，易出現低血糖、高皮質醇與恢復不佳。</li>
+      </ul>
+      <div class="source-tag">知識來源：LLM Wiki / 02-mitochondria-and-metabolism.md</div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide">
+      <h2>4. 2026 新校準：每週時間少，別死守 Zone 2</h2>
+      <p>職業選手每週練 15–25+ 小時，80% Zone 2 是為了控制疲勞；但<strong>每週只練 2–4.5 小時</strong>的上班族或新手若照搬，總刺激量可能不足。</p>
+      <div class="grid-2">
+        <div class="box">
+          <div class="box-title">時間有限者（如每週 &lt; 4.5 小時）</div>
+          <p>可提高中高強度（甜區、閾值、間歇）比例，在有限時間內有效拉升心肺（VO2max），Zone 2 作為輔助或假日長有氧。</p>
+        </div>
+        <div class="box">
+          <div class="box-title">時間較充裕者（如每週 9–15+ 小時）</div>
+          <p>提高低強度比例，避免高強度過量導致神經與荷爾蒙疲勞，穩健累積有氧底座。</p>
+        </div>
+      </div>
+      <div class="source-tag">知識來源：LLM Wiki / 03-2026-scientific-recalibration.md</div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide">
+      <h2>5. 實戰怎麼做？交談測試與避開地雷</h2>
+      <ul>
+        <li><strong>交談測試（Talk Test）：</strong>Zone 2 大致可<strong>用完整句子順暢說話</strong>；只能講短句多半已偏 Zone 3，只能蹦單字則偏高強度。</li>
+        <li><strong>避開「假性 Zone 3」與「過慢 Zone 1」：</strong>遇到坡度或紅綠燈起步若不降檔、心率一路往上飄，就變成 Zone 3；若過度怕超標而壓得過低，刺激則偏弱。</li>
+        <li><strong>新手第一要務是持續：</strong>若剛起步心率易飆高，允許走跑交替或混搭短間歇，先建立習慣與樂趣比死守數字更重要。</li>
+      </ul>
+      <div class="source-tag">知識來源：LLM Wiki / 04-practical-execution.md &amp; 05-faq-and-myths.md</div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="slide">
+      <h2>6. 隨堂小測驗：檢驗你懂了沒？</h2>
+      <p>小明每週只能抽空跑 2.5 小時，他看到「頂尖選手 80% 練 Zone 2」後，決定每次只慢跑 30 分鐘且一過心率上限就改走。根據 Wiki 觀點，哪種調整較合理？</p>
+      <button class="quiz-btn" onclick="checkAnswer(false)">A. 嚴格維持每次 30 分鐘超慢跑，只要心率不超標就一定能快速拉高 VO2max</button>
+      <button class="quiz-btn" onclick="checkAnswer(true)">B. 適度混搭輕鬆跑、節奏跑或短間歇，兼顧心肺刺激與運動樂趣/持續性</button>
+      <button class="quiz-btn" onclick="checkAnswer(false)">C. 每次跑 2 小時以上且完全不吃碳水，才能逼出最大燃脂效果</button>
+      <div id="quiz-feedback"></div>
+      <div class="source-tag">知識來源：LLM Wiki / 03-2026-scientific-recalibration.md、04-practical-execution.md、05-faq-and-myths.md</div>
+    </section>
+  </main>
+
+  <footer>
+    <div style="font-size: 13px; color: var(--muted);">提示：可使用鍵盤 ← / → 切換投影片</div>
+    <div class="controls">
+      <button id="prev-btn" onclick="changeSlide(-1)">上一頁</button>
+      <button id="next-btn" onclick="changeSlide(1)">下一頁</button>
+    </div>
+  </footer>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    const counter = document.getElementById('slide-counter');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    let current = 0;
+
+    function render() {
+      slides.forEach((s, idx) => s.classList.toggle('active', idx === current));
+      counter.textContent = `${current + 1} / ${slides.length}`;
+      prevBtn.disabled = current === 0;
+      nextBtn.disabled = current === slides.length - 1;
+    }
+
+    function changeSlide(delta) {
+      const next = current + delta;
+      if (next >= 0 && next < slides.length) {
+        current = next;
+        render();
+      }
+    }
+
+    function checkAnswer(isCorrect) {
+      const fb = document.getElementById('quiz-feedback');
+      if (isCorrect) {
+        fb.style.color = '#34d399';
+        fb.textContent = '答對了！每週總時數有限時，混搭中高強度與維持可持續的習慣，比死守單一區間更有益於整體心肺與長期堅持。';
+      } else {
+        fb.style.color = '#f87171';
+        fb.textContent = '再想想看！請回顧第 4 與第 5 張投影片關於「時間有限者策略」與「新手持續性」的說明。';
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') changeSlide(1);
+      if (e.key === 'ArrowLeft') changeSlide(-1);
+    });
+
+    render();
+  </script>
+</body>
+</html>
